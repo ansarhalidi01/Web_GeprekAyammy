@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Geprek Ayammy - Selalu Dihati</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Geprek Ayammy</h1>
+            <nav>
+                <ul>
+                    <li><a href="#home">Beranda</a></li>
+                    <li><a href="#products">Menu</a></li>
+                    <li><a href="#contact">Kontak</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="container">
+            <h2>Selamat Datang di Geprek Ayammy</h2>
+            <p>Ayam geprek special, gurih, dan fresh. Pesan sekarang untuk pengalaman kuliner terbaik!</p>
+            <img src="img/geprek1.jpg" alt="Ayam Geprek" class="hero-img">
+            <br>
+            <button onclick="scrollToProducts()">Lihat Menu</button>
+        </div>
+    </section>
+
+    <section id="products" class="products">
+        <div class="container">
+            <h2>Menu Kami</h2>
+            <div class="product-grid">
+                <div class="product">
+                    <img src="img/geprek3.jpg" alt="Paket Ayam Geprek">
+                    <h3>Paket Ayam Geprek</h3>
+                    <p>Rp 13.000 - Ayam Geprek Renyah dengan menu spesial.</p>
+                    <button onclick="addToCart('Paket Ayam Geprek')">Tambah ke Keranjang</button>
+                    <a href="https://wa.me/6282399392182?text=Saya%20mau%20pesan%20Paket%20Ayam%20Geprek" target="_blank">
+                        <button class="order-btn">Pesan Sekarang</button>
+                    </a>
+                </div>
+                <div class="product">
+                    <img src="img/geprek4.jpg" alt="Mie Ayam Geprek">
+                    <h3>Mie Ayam Geprek</h3>
+                    <p>Rp 13.000 - Mie Ayam Geprek bikin nagih.</p>
+                    <button onclick="addToCart('Mie Ayam Geprek')">Tambah ke Keranjang</button>
+                    <a href="https://wa.me/6282399392182?text=Saya%20mau%20pesan%20Mie%20Ayam%20Geprek" target="_blank">
+                        <button class="order-btn">Pesan Sekarang</button>
+                    </a>
+                </div>
+                <div class="product">
+                    <img src="img/geprek5.jpg" alt="Paket Ayam Iloni">
+                    <h3>Paket Ayam Iloni</h3>
+                    <p>Rp 13.000 - Ayam Iloni Rasa Tambah</p>
+                    <button onclick="addToCart('Paket Ayam Iloni')">Tambah ke Keranjang</button>
+                    <a href="https://wa.me/6282399392182?text=Saya%20mau%20pesan%20Paket%20Ayam%20Iloni" target="_blank">
+                        <button class="order-btn">Pesan Sekarang</button>
+                    </a>
+                </div>
+            </div>
+            <div id="cart" class="cart">
+                <h3>Keranjang Belanja</h3>
+                <ul id="cart-items"></ul>
+                <button onclick="clearCart()">Kosongkan Keranjang</button>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="container">
+            <p>Hubungi Kami: 082399292182 - 089699250576 | Email: geprekayammy@gmail.com</p>
+            <p>Ikuti di Instagram: @geprekayammy</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
